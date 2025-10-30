@@ -1,0 +1,6 @@
+sphinx==7.4.7
+pyyaml
+pytest
+PyQt5
+pytest-mock
+mock

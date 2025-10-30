@@ -1,0 +1,17 @@
+2024-11-28 08:40:26 - views.task - WARNING - Méthode task.change_state() non finalisée
+2024-11-28 08:40:27 - views.task - WARNING - Méthode task.change_state() non finalisée
+2024-11-28 08:40:28 - views.task - WARNING - Méthode task.change_state() non finalisée
+2024-11-28 08:40:28 - views.task - WARNING - Méthode task.change_state() non finalisée
+2024-11-28 08:40:35 - views.tasks_list - WARNING - Méthode tasks.tasks_list.add_task non fonctionnelle
+2024-11-28 08:57:17 - views.task - WARNING - Méthode task.change_state() non finalisée
+2024-11-28 08:57:17 - views.task - WARNING - Méthode task.change_state() non finalisée
+2024-11-28 08:57:18 - views.task - WARNING - Méthode task.change_state() non finalisée
+2024-11-28 08:57:18 - views.task - WARNING - Méthode task.change_state() non finalisée
+2024-11-28 08:57:26 - views.tasks_list - WARNING - Fonction tasks.tasks_list.to_file non fonctionnelle
+2024-11-28 08:57:28 - views.app - WARNING - Méthode tasks.tasks_list.from_bdd non fonctionnelle
+2024-12-02 11:34:58 - views.task - WARNING - Méthode task.change_state() non finalisée
+2024-12-02 11:34:58 - views.task - WARNING - Méthode task.change_state() non finalisée
+2024-12-02 11:34:59 - views.task - WARNING - Méthode task.change_state() non finalisée
+2024-12-02 11:34:59 - views.task - WARNING - Méthode task.change_state() non finalisée
+2024-12-02 12:38:54 - views.tasks_list - WARNING - Méthode tasks.tasks_list.add_task non fonctionnelle
+2024-12-02 12:41:07 - views.app - WARNING - Méthode tasks.tasks_list.get_from_file non fonctionnelle
